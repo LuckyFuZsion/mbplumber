@@ -48,7 +48,7 @@ export const SECTION_LABELS: Record<SectionKey, string> = {
   faq: "FAQs",
 };
 
-export const SERVICE_ICONS = ["bathrooms", "general-plumbing", "taps", "sinks", "heating"] as const;
+export const SERVICE_ICONS = ["bathrooms", "general-plumbing", "taps", "sinks", "heating", "heating-flush", "project-management"] as const;
 
 export const DEFAULT_CONTENT: SiteContent = {
   business: {
