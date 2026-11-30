@@ -69,6 +69,17 @@ export async function Footer() {
         <span className="mx-2">·</span>
         Site last updated{" "}
         <time dateTime={updated}>{new Date(updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</time>
+        <a
+          href="https://webfuzsion.co.uk"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Site by WebFuZsion (opens in a new tab)"
+          className="mt-4 flex items-center justify-center gap-2 opacity-80 transition-opacity hover:opacity-100"
+        >
+          <span>Site by</span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/webfuzsion-logo.png" alt="WebFuZsion" width={180} height={45} className="h-6 w-auto" />
+        </a>
       </div>
     </footer>
   );
